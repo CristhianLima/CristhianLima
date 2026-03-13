@@ -2,11 +2,11 @@
 
 **`Desenvolvedor em Aprendizado`**
 
-Sou Cristhian, tenho 19 anos e sou estudante de Análise e Desenvolvimento de Sistemas, em SP.
+Sou Cristhian, tenho 19 anos e sou estudante de Análise e Desenvolvimento de Sistemas.
 
 Estou há 3 anos imerso na área de tecnologia e sou alguém que adora encontrar formas de inovar e resolver problemas da melhor maneira possível.
 
-Sou movido por aprendizado contínuo, pensamento crítico e curiosidade intelectual, valores que também desenvolvo por meio do estudo da Filosofia. Compartilho minha trajetória e evolução profissional no Linkedin.
+Sou movido pela curiosidade e por aquele frio na barriga que só o aprendizado de algo totalmente novo proporciona. Acredito que a evolução é um processo contínuo, e compartilho cada passo dessa trajetória e minha evolução profissional no LinkedIn
 
 <p align="left">
     <a href="https://www.linkedin.com/in/cristhiancabral/" target="_blank">
